@@ -1,0 +1,203 @@
+{
+  "Meta": {
+    "title": "Nihad Abbasov — Frontend Developer",
+    "description": "Senior frontend developer in Baku. Production React and Next.js for insurance and e-commerce. Open to senior roles and selected freelance work."
+  },
+  "Nav": {
+    "work": "Work",
+    "experience": "Experience",
+    "contact": "Contact",
+    "skip": "Skip to content",
+    "sections": "Sections",
+    "language": "Language"
+  },
+  "Hero": {
+    "eyebrow": "Senior frontend · 6+ years",
+    "headline": "I build the last screen before the <em>money moves</em>.",
+    "lede": "Six years of production React and Next.js, mostly insurance and e-commerce. I led a team of five at Ante, I mentor developers at Xalq Insurance, and I am open to a senior role or a freelance project.",
+    "status": "Open to senior roles and selected freelance work.",
+    "location": "Baku, Azerbaijan",
+    "portraitAlt": "Portrait of Nihad Abbasov",
+    "ctaWork": "See the work",
+    "ctaContact": "Start a conversation",
+    "ctaCv": "CV"
+  },
+  "Stats": {
+    "years": "6+",
+    "yearsLabel": "Years shipping React and Next.js",
+    "score": "88→100",
+    "scoreLabel": "Lighthouse on the insurance sites",
+    "led": "5",
+    "ledLabel": "People led at Ante Technologies",
+    "mentored": "3",
+    "mentoredLabel": "Developers mentored at Xalq Insurance"
+  },
+  "Work": {
+    "index": "01",
+    "title": "Selected work",
+    "view": "Case study"
+  },
+  "Projects": {
+    "casco-plus": {
+      "title": "Casco Plus",
+      "kind": "Vehicle insurance",
+      "summary": "Buy a policy and get the certificate online. Secure payment, API-driven issuance.",
+      "imageAlt": "Casco Plus car information step, with plate search and vehicle details.",
+      "role": "Senior Frontend Developer",
+      "company": "Xalq Insurance OJSC",
+      "period": "Apr 2024 — Present",
+      "body": [
+        "A customer-facing vehicle insurance product. People purchase a Casco Plus policy and receive the certificate online.",
+        "Payments run through a secure flow. Policy management and issuance are driven by APIs. Forms use React Hook Form, state sits in Jotai, and the interface is localized with next-intl."
+      ],
+      "outcome": "Lighthouse on the insurance product sites moved from 88 to 100."
+    },
+    "saglam-yasha": {
+      "title": "Sağlam Yaşa",
+      "kind": "Health insurance",
+      "summary": "Browse coverage and medical services, then buy a health policy online.",
+      "imageAlt": "Sağlam Yaşa payment step after the policy is created.",
+      "role": "Senior Frontend Developer",
+      "company": "Xalq Insurance OJSC",
+      "period": "Apr 2024 — Present",
+      "body": [
+        "A health insurance product. Visitors browse coverage and medical services, then buy a policy online.",
+        "The same production surface as Casco Plus: secure payment, API-driven issuance, React Hook Form, Jotai, and next-intl."
+      ],
+      "outcome": "Shipped with the insurance sites that reached a Lighthouse score of 100, up from 88."
+    },
+    "hypertitan": {
+      "title": "HyperTitan",
+      "kind": "Computer store",
+      "summary": "A responsive shop with a secure payment gateway. Online sales up 20%.",
+      "imageAlt": "HyperTitan monitor catalog, with brand filters and product prices.",
+      "role": "",
+      "company": "",
+      "period": "",
+      "body": [
+        "A responsive e-commerce platform for a computer store, with a secure payment gateway.",
+        "Built with Next.js and Tailwind so the catalog and checkout hold up on small screens."
+      ],
+      "outcome": "Online sales increased by 20%."
+    },
+    "keyword-alchemist": {
+      "title": "Keyword Alchemist",
+      "kind": "Marketing tool",
+      "summary": "Keyword match-type variations for marketing teams, instead of spreadsheet copy-paste.",
+      "imageAlt": "Keyword Alchemist generating phrase and exact match keywords.",
+      "role": "Personal project",
+      "company": "",
+      "period": "",
+      "body": [
+        "A personal tool that generates keyword search-type variations for marketing teams.",
+        "It takes the place of copying and pasting rows in a spreadsheet by hand."
+      ],
+      "outcome": ""
+    }
+  },
+  "Experience": {
+    "index": "02",
+    "title": "Experience",
+    "jobs": [
+      {
+        "role": "Senior Frontend Developer",
+        "company": "Xalq Insurance OJSC",
+        "period": "Apr 2024 — Present",
+        "stack": "Next.js / React / TypeScript / Jotai / React Hook Form / Tailwind / CI/CD",
+        "points": [
+          "Built customer-facing insurance sites where people buy a policy and receive the certificate online, including Casco Plus (vehicle) and Sağlam Yaşa (health).",
+          "Integrated secure payment flows and API-driven policy management for onboarding and issuance.",
+          "Raised the Lighthouse score from 88 to 100 across the insurance product sites.",
+          "Reviewed pull requests and mentored 3 developers, shipping with design and backend.",
+          "Validated forms with React Hook Form and kept complex state in Jotai."
+        ]
+      },
+      {
+        "role": "Frontend Developer (Remote)",
+        "company": "Ante Technologies",
+        "period": "Jul 2021 — Apr 2024",
+        "stack": "React / TypeScript / Next.js / Jest / Redux",
+        "points": [
+          "Led a team of five on REST API integration.",
+          "Cut page load times by 25%.",
+          "Built interfaces in React and Next.js.",
+          "Added Jest tests to hold the quality of the codebase."
+        ]
+      },
+      {
+        "role": "Junior Frontend Developer",
+        "company": "Oxford College Baku",
+        "period": "May 2020 — Jul 2021",
+        "stack": "HTML5 / CSS3 / JavaScript / jQuery / Bootstrap / WordPress",
+        "points": [
+          "Built responsive layouts across screen sizes. Mobile engagement rose 20%.",
+          "Helped build an e-learning platform. Online course enrollment rose 15%.",
+          "Wrote custom JavaScript components for interaction."
+        ]
+      }
+    ]
+  },
+  "Skills": {
+    "index": "03",
+    "title": "Skills",
+    "core": "Core",
+    "state": "State and data",
+    "tools": "Tools and practice"
+  },
+  "Background": {
+    "index": "04",
+    "education": "Education",
+    "languages": "Languages",
+    "studies": [
+      {
+        "period": "Sep 2021 — Jun 2023",
+        "degree": "Master's degree",
+        "field": "Cybersecurity",
+        "school": "Azerbaijan State Economic University"
+      },
+      {
+        "period": "Sep 2017 — Jun 2021",
+        "degree": "Bachelor's degree",
+        "field": "Information Technologies",
+        "school": "Azerbaijan State Oil and Industry University"
+      }
+    ],
+    "spoken": ["English — C1", "Azerbaijani — Native", "Turkish — Fluent"]
+  },
+  "Football": {
+    "index": "05",
+    "title": "Football",
+    "lede": "I love the game. Keep the ball, wait, then send it.",
+    "fan": "I am a big FC Barcelona fan.",
+    "motto": "Més que un club"
+  },
+  "Listening": {
+    "index": "06",
+    "title": "On repeat",
+    "lede": "The artists I play the most.",
+    "range": "All time · Spotify"
+  },
+  "Contact": {
+    "index": "07",
+    "title": "Contact",
+    "line": "A role or a project. Write directly.",
+    "email": "Email",
+    "phone": "Phone",
+    "github": "GitHub",
+    "linkedin": "LinkedIn"
+  },
+  "Case": {
+    "back": "All work",
+    "role": "Role",
+    "company": "Company",
+    "period": "Period",
+    "stack": "Stack",
+    "outcome": "What changed",
+    "visit": "Visit live site",
+    "next": "Next"
+  },
+  "NotFound": {
+    "title": "This page is not here.",
+    "back": "Back home"
+  }
+}

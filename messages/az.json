@@ -1,0 +1,203 @@
+{
+  "Meta": {
+    "title": "Nihad Abbasov — Frontend Developer",
+    "description": "Bakıda senior frontend developer. Sığorta və e-ticarət üçün production React və Next.js. Senior rollara və seçilmiş frilans işlərə açığam."
+  },
+  "Nav": {
+    "work": "İşlər",
+    "experience": "Təcrübə",
+    "contact": "Əlaqə",
+    "skip": "Məzmuna keç",
+    "sections": "Bölmələr",
+    "language": "Dil"
+  },
+  "Hero": {
+    "eyebrow": "Senior frontend · 6+ il",
+    "headline": "<em>Pul</em> hərəkətə keçməzdən əvvəlki son ekranı qururam.",
+    "lede": "Altı ildən çoxdur production React və Next.js yazıram — əsasən sığorta və e-ticarət. Ante-də beş nəfərlik komandaya rəhbərlik etmişəm, Xalq Sığortada developerlərə mentorluq edirəm. Senior rola və ya frilans layihəyə açığam.",
+    "status": "Senior rollara və seçilmiş frilans işlərə açığam.",
+    "location": "Bakı, Azərbaycan",
+    "portraitAlt": "Nihad Abbasovun portreti",
+    "ctaWork": "İşlərə bax",
+    "ctaContact": "Yaz",
+    "ctaCv": "CV"
+  },
+  "Stats": {
+    "years": "6+",
+    "yearsLabel": "İl React və Next.js ilə",
+    "score": "88→100",
+    "scoreLabel": "Lighthouse, sığorta saytlarında",
+    "led": "5",
+    "ledLabel": "Nəfər, Ante Technologies komandası",
+    "mentored": "3",
+    "mentoredLabel": "Developer, Xalq Sığortada mentorluq"
+  },
+  "Work": {
+    "index": "01",
+    "title": "Seçilmiş işlər",
+    "view": "Keys"
+  },
+  "Projects": {
+    "casco-plus": {
+      "title": "Casco Plus",
+      "kind": "Nəqliyyat sığortası",
+      "summary": "Polis al, sertifikatı onlayn əldə et. Təhlükəsiz ödəniş, API ilə buraxılış.",
+      "imageAlt": "Casco Plus avtomobil məlumatı addımı: nömrə axtarışı və nəqliyyat vasitəsinin detalları.",
+      "role": "Senior frontend developer",
+      "company": "Xalq Sığorta ASC",
+      "period": "Aprel 2024 — indiyədək",
+      "body": [
+        "Müştəriyə açıq nəqliyyat sığortası məhsulu. İnsanlar Casco Plus polisi alır və sertifikatı onlayn əldə edir.",
+        "Ödəniş təhlükəsiz axınla keçir. Polisin idarəsi və buraxılışı API ilə gedir. Formlar React Hook Form, state Jotai, interfeys next-intl ilə lokallaşdırılıb."
+      ],
+      "outcome": "Sığorta məhsul saytlarında Lighthouse 88-dən 100-ə qalxdı."
+    },
+    "saglam-yasha": {
+      "title": "Sağlam Yaşa",
+      "kind": "Sağlamlıq sığortası",
+      "summary": "Örtüyü və tibbi xidmətləri nəzərdən keçir, sonra polisi onlayn al.",
+      "imageAlt": "Sağlam Yaşa ödəniş addımı, polis yaradıldıqdan sonra.",
+      "role": "Senior frontend developer",
+      "company": "Xalq Sığorta ASC",
+      "period": "Aprel 2024 — indiyədək",
+      "body": [
+        "Sağlamlıq sığortası məhsulu. Ziyarətçi örtüyü və tibbi xidmətləri nəzərdən keçirir, sonra polisi onlayn alır.",
+        "Casco Plus ilə eyni production səthi: təhlükəsiz ödəniş, API ilə buraxılış, React Hook Form, Jotai və next-intl."
+      ],
+      "outcome": "Lighthouse göstəricisi 88-dən 100-ə çatan sığorta saytları ilə birlikdə buraxılıb."
+    },
+    "hypertitan": {
+      "title": "HyperTitan",
+      "kind": "Kompüter mağazası",
+      "summary": "Təhlükəsiz ödəniş keçidi olan responsiv mağaza. Onlayn satış 20% artıb.",
+      "imageAlt": "HyperTitan monitor kataloqu, brend filtrləri və məhsul qiymətləri ilə.",
+      "role": "",
+      "company": "",
+      "period": "",
+      "body": [
+        "Kompüter mağazası üçün responsiv e-ticarət platforması, təhlükəsiz ödəniş keçidi ilə.",
+        "Kataloq və checkout kiçik ekranlarda da işləsin deyə Next.js və Tailwind ilə qurulub."
+      ],
+      "outcome": "Onlayn satışlar 20% artıb."
+    },
+    "keyword-alchemist": {
+      "title": "Keyword Alchemist",
+      "kind": "Marketinq aləti",
+      "summary": "Marketinq komandaları üçün açar söz variasiyaları — cədvəldə əllə kopyalamaq əvəzinə.",
+      "imageAlt": "Keyword Alchemist ifadə və dəqiq uyğunluq açar sözləri yaradır.",
+      "role": "Şəxsi layihə",
+      "company": "",
+      "period": "",
+      "body": [
+        "Marketinq komandaları üçün açar söz axtarış tipi variasiyaları yaradan şəxsi alət.",
+        "Cədvəllərdə sətirləri əl ilə kopyalayıb yapışdırmağın yerini tutur."
+      ],
+      "outcome": ""
+    }
+  },
+  "Experience": {
+    "index": "02",
+    "title": "Təcrübə",
+    "jobs": [
+      {
+        "role": "Senior frontend developer",
+        "company": "Xalq Sığorta ASC",
+        "period": "Aprel 2024 — indiyədək",
+        "stack": "Next.js / React / TypeScript / Jotai / React Hook Form / Tailwind / CI/CD",
+        "points": [
+          "Müştərilərin polis aldığı və sertifikatı onlayn əldə etdiyi sığorta saytları qurdum — o cümlədən Casco Plus (nəqliyyat) və Sağlam Yaşa (sağlamlıq).",
+          "Onboarding və buraxılış üçün təhlükəsiz ödəniş axınını və API ilə polis idarəsini qoşdum.",
+          "Sığorta məhsul saytlarında Lighthouse göstəricisini 88-dən 100-ə qaldırdım.",
+          "Pull request-lərə baxdım, 3 developerə mentorluq etdim və funksiyaları dizayn və backend ilə birlikdə buraxdıq.",
+          "Form yoxlamasını React Hook Form ilə, mürəkkəb state-i isə Jotai ilə qurdum."
+        ]
+      },
+      {
+        "role": "Frontend developer (uzaqdan)",
+        "company": "Ante Technologies",
+        "period": "İyul 2021 — Aprel 2024",
+        "stack": "React / TypeScript / Next.js / Jest / Redux",
+        "points": [
+          "REST API inteqrasiyasında beş nəfərlik komandaya rəhbərlik etdim.",
+          "Səhifənin yüklənmə müddətini 25% azaltdım.",
+          "İnterfeysləri React və Next.js ilə qurdum.",
+          "Kod bazasının keyfiyyəti üçün Jest testləri əlavə etdim."
+        ]
+      },
+      {
+        "role": "Kiçik frontend developer",
+        "company": "Oxford College Bakı",
+        "period": "May 2020 — İyul 2021",
+        "stack": "HTML5 / CSS3 / JavaScript / jQuery / Bootstrap / WordPress",
+        "points": [
+          "Müxtəlif ekran ölçüləri üçün responsiv düzümlər qurdum. Mobil fəallıq 20% artdı.",
+          "E-learning platformasının hazırlanmasında iştirak etdim. Onlayn kurs qeydiyyatı 15% artdı.",
+          "İnteraksiya üçün xüsusi JavaScript komponentləri yazdım."
+        ]
+      }
+    ]
+  },
+  "Skills": {
+    "index": "03",
+    "title": "Bacarıqlar",
+    "core": "Əsas",
+    "state": "State və data",
+    "tools": "Alətlər və praktika"
+  },
+  "Background": {
+    "index": "04",
+    "education": "Təhsil",
+    "languages": "Dillər",
+    "studies": [
+      {
+        "period": "Sentyabr 2021 — İyun 2023",
+        "degree": "Magistr",
+        "field": "Kibertəhlükəsizlik",
+        "school": "Azərbaycan Dövlət İqtisad Universiteti"
+      },
+      {
+        "period": "Sentyabr 2017 — İyun 2021",
+        "degree": "Bakalavr",
+        "field": "İnformasiya texnologiyaları",
+        "school": "Azərbaycan Dövlət Neft və Sənaye Universiteti"
+      }
+    ],
+    "spoken": ["İngilis — C1", "Azərbaycan — ana dili", "Türk — səlis"]
+  },
+  "Football": {
+    "index": "05",
+    "title": "Futbol",
+    "lede": "Oyunu sevirəm. Topu saxla, gözlə, sonra göndər.",
+    "fan": "Böyük FC Barcelona azarkeşiyəm.",
+    "motto": "Més que un club"
+  },
+  "Listening": {
+    "index": "06",
+    "title": "Təkrarlananlar",
+    "lede": "Ən çox dinlədiyim ifaçılar.",
+    "range": "Bütün dövr · Spotify"
+  },
+  "Contact": {
+    "index": "07",
+    "title": "Əlaqə",
+    "line": "Rol və ya layihə. Birbaşa yazın.",
+    "email": "E-poçt",
+    "phone": "Telefon",
+    "github": "GitHub",
+    "linkedin": "LinkedIn"
+  },
+  "Case": {
+    "back": "Bütün işlər",
+    "role": "Rol",
+    "company": "Şirkət",
+    "period": "Dövr",
+    "stack": "Stek",
+    "outcome": "Nə dəyişdi",
+    "visit": "Canlı sayta keç",
+    "next": "Növbəti"
+  },
+  "NotFound": {
+    "title": "Bu səhifə yoxdur.",
+    "back": "Ana səhifəyə qayıt"
+  }
+}
