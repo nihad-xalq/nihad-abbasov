@@ -84,7 +84,7 @@ export default async function HomePage() {
             {hero("eyebrow")}
           </p>
           <div className="draw mt-4 h-px w-16 bg-signal" />
-          <h1 className="hero-in delay-1 mt-6 max-w-[14ch] font-display text-[clamp(2.35rem,5.4vw,4.5rem)] leading-[0.94] tracking-[-0.03em]">
+          <h1 className="hero-in delay-1 mt-6 max-w-[14ch] font-display text-[clamp(2.2rem,5vw,4.15rem)] leading-[0.94] tracking-[-0.03em]">
             {hero.rich("headline", {
               em: (chunks) => <em className="text-signal not-italic">{chunks}</em>,
             })}
