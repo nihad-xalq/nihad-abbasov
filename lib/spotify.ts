@@ -88,8 +88,8 @@ type SpotifyArtistResponse = {
 function configured() {
   return Boolean(
     process.env.SPOTIFY_CLIENT_ID &&
-      process.env.SPOTIFY_CLIENT_SECRET &&
-      process.env.SPOTIFY_REFRESH_TOKEN,
+    process.env.SPOTIFY_CLIENT_SECRET &&
+    process.env.SPOTIFY_REFRESH_TOKEN,
   );
 }
 
@@ -107,17 +107,20 @@ export async function getTopArtists(): Promise<SpotifyArtist[]> {
       `${process.env.SPOTIFY_CLIENT_ID}:${process.env.SPOTIFY_CLIENT_SECRET}`,
     ).toString("base64");
 
-    const tokenResponse = await spotifyFetch("https://accounts.spotify.com/api/token", {
-      method: "POST",
-      headers: {
-        Authorization: `Basic ${credentials}`,
-        "Content-Type": "application/x-www-form-urlencoded",
+    const tokenResponse = await spotifyFetch(
+      "https://accounts.spotify.com/api/token",
+      {
+        method: "POST",
+        headers: {
+          Authorization: `Basic ${credentials}`,
+          "Content-Type": "application/x-www-form-urlencoded",
+        },
+        body: new URLSearchParams({
+          grant_type: "refresh_token",
+          refresh_token: process.env.SPOTIFY_REFRESH_TOKEN ?? "",
+        }).toString(),
       },
-      body: new URLSearchParams({
-        grant_type: "refresh_token",
-        refresh_token: process.env.SPOTIFY_REFRESH_TOKEN ?? "",
-      }).toString(),
-    });
+    );
 
     if (!tokenResponse.ok) return [];
 
