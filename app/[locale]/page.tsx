@@ -38,9 +38,9 @@ export default async function HomePage() {
 
   const figures = [
     { value: stats("years"), label: stats("yearsLabel") },
-    { value: stats("score"), label: stats("scoreLabel") },
-    { value: stats("led"), label: stats("ledLabel") },
-    { value: stats("mentored"), label: stats("mentoredLabel") },
+    // { value: stats("score"), label: stats("scoreLabel") },
+    // { value: stats("led"), label: stats("ledLabel") },
+    // { value: stats("mentored"), label: stats("mentoredLabel") },
   ];
 
   const skillLabels = {
@@ -84,7 +84,7 @@ export default async function HomePage() {
             {hero("eyebrow")}
           </p>
           <div className="draw mt-4 h-px w-16 bg-signal" />
-          <h1 className="hero-in delay-1 mt-6 max-w-[14ch] font-display text-[clamp(2.2rem,5vw,4.15rem)] leading-[0.94] tracking-[-0.03em]">
+          <h1 className="hero-in delay-1 mt-6 max-w-[14ch] font-display text-[clamp(2.2rem,5vw,4rem)] leading-[0.94] tracking-[-0.03em]">
             {hero.rich("headline", {
               em: (chunks) => <em className="text-signal not-italic">{chunks}</em>,
             })}
@@ -144,7 +144,7 @@ export default async function HomePage() {
         </div>
       </section>
 
-      <section id="work" className="mx-auto w-full max-w-[1120px] px-5 py-20 sm:px-8 md:py-28">
+      {/* <section id="work" className="mx-auto w-full max-w-[1120px] px-5 py-20 sm:px-8 md:py-28">
         <Reveal>
           <p className="text-xs tracking-[0.22em] text-signal uppercase">{work("index")}</p>
           <h2 className="mt-3 font-display text-4xl tracking-tight md:text-5xl">{work("title")}</h2>
@@ -178,7 +178,7 @@ export default async function HomePage() {
             </Link>
           ))}
         </div>
-      </section>
+      </section> */}
 
       <section id="experience" className="border-t border-line">
         <div className="mx-auto w-full max-w-[1120px] px-5 py-20 sm:px-8 md:py-28">
